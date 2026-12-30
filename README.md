@@ -1,5 +1,7 @@
 # Docker Node App
 
+[![CI](https://github.com/keshav-bawaniwal/docker-node-app/actions/workflows/ci.yml/badge.svg)](https://github.com/keshav-bawaniwal/docker-node-app/actions/workflows/ci.yml)
+
 A small Node.js web app that I use to practise Docker and GitHub Actions.
 
 ## What it does
